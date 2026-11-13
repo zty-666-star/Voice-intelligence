@@ -1,0 +1,140 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>04 / 12 · 系统架构</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>一条指令从麦克风走到动作，只经过四层</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="136" width="185" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>01　接入层</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="285" topLeftY="136" width="185" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>02　协调层</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="490" topLeftY="136" width="185" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>03　解析层</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="695" topLeftY="136" width="185" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>04　存储与后台</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="162" endX="880" endY="162">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="176" width="185" height="140">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.85" verticalAlign="top">
+        <p>VoiceChatActivity</p>
+        <p>RuleListActivity</p>
+        <p>RuleDetailActivity</p>
+        <p>EngineStatsActivity</p>
+        <p>ReminderCenterActivity</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="285" topLeftY="176" width="185" height="140">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.85" verticalAlign="top">
+        <p>VoiceChatViewModel</p>
+        <p>StateFlow 消息流</p>
+        <p>VoiceRepository</p>
+        <p>种子规则注入</p>
+        <p>提醒入队调度</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="490" topLeftY="176" width="185" height="140">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.85" verticalAlign="top">
+        <p>CommandRuleEngine</p>
+        <p>五阶段匹配</p>
+        <p>SlotExtractor</p>
+        <p>四组正则槽位</p>
+        <p>DeviceController + TTS</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="695" topLeftY="176" width="185" height="140">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.85" verticalAlign="top">
+        <p>Room 三张表</p>
+        <p>WorkManager 唯一任务</p>
+        <p>ReminderWorker</p>
+        <p>NotificationActionReceiver</p>
+        <p>通知渠道与双按钮</p>
+      </content>
+    </shape>
+
+    <line startX="266" startY="300" endX="284" endY="300">
+      <border color="rgb(0, 112, 186)" width="2"/>
+      <endArrow type="solid-triangle" widthScale="sm" heightScale="sm"/>
+    </line>
+    <line startX="471" startY="300" endX="489" endY="300">
+      <border color="rgb(0, 112, 186)" width="2"/>
+      <endArrow type="solid-triangle" widthScale="sm" heightScale="sm"/>
+    </line>
+    <line startX="676" startY="300" endX="694" endY="300">
+      <border color="rgb(0, 112, 186)" width="2"/>
+      <endArrow type="solid-triangle" widthScale="sm" heightScale="sm"/>
+    </line>
+
+    <line startX="80" startY="330" endX="880" endY="330">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="342" width="800" height="70">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.7" verticalAlign="top">
+        <p>数据流：麦克风或文字 → ViewModel 落库并调用引擎 → 引擎返回 ParseResult（意图、槽位、置信度）→ 按意图分派到设备控制、提醒入队、页面跳转与 TTS 播报。</p>
+        <p>解析层与存储层是双向的：引擎每次命中都要回写命中次数，规则列表变化后立即影响下一次匹配。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="452" width="800" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>图 1　四层结构 · 包名 com.zty.voiceintelligence，源码 app/src/main/java/com/zty/voiceintelligence</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：本项目源码目录 core/engine、data、ui、companion 四个包的实际类结构</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>这是整个工程的骨架，四个包对应四层：接入、协调、解析、存储与后台。</p>
+      <p>请注意第三层：所有算法都在这里，CommandRuleEngine 负责五阶段匹配，SlotExtractor 负责从一句话里抽出时间、内容、设备、算式这些槽位。</p>
+      <p>第四层是伴生模块的地盘，Room 和 WorkManager 都在这里。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

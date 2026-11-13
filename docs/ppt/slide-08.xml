@@ -1,0 +1,116 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>08 / 12 · 设备能力</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>说“打开蓝牙”就真的打开，不是回一句话</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <img src="FLUsblQYBoe0bExMK75cIYD16we" topLeftX="96" topLeftY="128" width="142" height="300">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </img>
+    <shape type="text" topLeftX="96" topLeftY="434" width="300" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>图 4　实测回复“蓝牙已开启。”</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="132" width="460" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>DeviceController.kt 五项能力全部落到真实系统调用</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="156" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>音量　AudioManager.adjustStreamVolume</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="176" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>按 STREAM_MUSIC 调整十级音量，带 FLAG_SHOW_UI 让系统音量条同步弹出，回调里读回当前值再回复</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="222" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>静音　AudioManager.ringerMode</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="242" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>切到 RINGER_MODE_SILENT，读回确认后再告诉用户“已静音”，而不是发完就报成功</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="288" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>手电筒　CameraManager.setTorchMode</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="308" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>先遍历摄像头查 FLASH_INFO_AVAILABLE，没有闪光灯就明确告诉用户设备不支持，不抛异常</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="354" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>蓝牙　BluetoothAdapter.enable / disable</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="374" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>需要 BLUETOOTH_CONNECT 权限，系统拒绝直接切换时如实返回“系统未允许应用直接切换蓝牙”</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="420" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>WiFi　只能跳系统设置页</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="440" width="460" height="34">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>Android 10 起第三方应用无法直接开关 WiFi，改为拉起 ACTION_WIFI_SETTINGS 并说明原因</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：模拟器 emulator-5554 实机截图，截图中“蓝牙已开启”为执行回调后读回的真实状态</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>这一页回应一个常见质疑：你的“打开蓝牙”是不是只是回了一句话？</p>
+      <p>不是。DeviceController 每一项都调真实系统 API，而且调完会读回状态再回复用户。</p>
+      <p>能力有边界的我也如实说，比如 WiFi 在 Android 10 之后第三方应用就是打不开的，那就跳设置页并说明。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

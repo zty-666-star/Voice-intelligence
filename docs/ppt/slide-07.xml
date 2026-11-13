@@ -1,0 +1,99 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>07 / 12 · 规则与统计</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>改一条正则，下一次解析立刻生效</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <img src="YKxEbkOkXo8jInx4dC2czmTb6ag" topLeftX="96" topLeftY="124" width="150" height="317">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </img>
+    <img src="AOerbRDgLoSuaFxMW3UclpGY6Ee" topLeftX="266" topLeftY="124" width="150" height="317">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </img>
+
+    <shape type="text" topLeftX="96" topLeftY="448" width="340" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>图 2　规则库列表　图 3　引擎统计看板</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="460" topLeftY="128" width="420" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>规则库到规则详情，构成课程要求的列表到详情导航</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="460" topLeftY="152" width="420" height="66">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.55" verticalAlign="top">
+        <p>首启注入四条种子规则：自然语言定时（优先级 100）、答辩演示专属（95）、系统设备开关（90）、早安日程问候（80）。</p>
+        <p>每条都显示正则、响应模板、意图类别、优先级与累计命中次数。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="460" topLeftY="230" width="420" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>详情页五个字段都可编辑，保存即写回 Room</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="460" topLeftY="254" width="420" height="54">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.55" verticalAlign="top">
+        <p>规则名、正则、意图、响应模板、优先级逐项可改，改完不需要重启应用，下一次输入就用新规则匹配。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="460" topLeftY="316" width="420" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>统计看板证明引擎在真实运行</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="460" topLeftY="340" width="420" height="54">
+      <content textType="body" fontSize="10" color="rgb(71, 85, 105)" lineSpacing="multiple:1.55" verticalAlign="top">
+        <p>规则 4 条全部启用，累计命中 4 次，消息 11 条；共享提醒 2 条全部处于待触发，这些数字来自 Room 的实时聚合。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="460" topLeftY="398" width="420" height="40">
+      <content textType="body" fontSize="10" color="rgb(0, 112, 186)" bold="true" lineSpacing="multiple:1.5" verticalAlign="top">
+        <p>命中次数从 1 涨到 4，是引擎每次匹配后回写 triggerCount 的结果，不是写死的展示值。</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：模拟器 emulator-5554 实机截图，规则库与统计看板页面，非设计稿</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>这两张是模拟器实拍，不是设计稿。左边是规则库，右边是统计看板。</p>
+      <p>重点看左边的累计命中：每条规则后面有“1 次”“2 次”这样的数字，那是引擎每次匹配成功后回写的。</p>
+      <p>右边统计页把四张表的数据聚合成一屏，用来向老师证明引擎确实在运行。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

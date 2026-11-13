@@ -1,0 +1,123 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>12 / 12 · 结论</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>能解释、能执行、能独立跑起来</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="132" width="440" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>三条结论，都可当场指到源码</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="158" width="440" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>01　每一次识别都可回溯</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="180" width="440" height="46">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>回复里带规则 ID、意图类别与置信度，界面上还能看到槽位徽章，任何一条回复都能定位到 CommandRuleEngine 的哪个分支</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="242" width="440" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>02　硬能力全部落在系统 API 上</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="264" width="440" height="46">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>录音走系统识别接口，设备控制走 AudioManager、CameraManager、BluetoothAdapter，定时走 WorkManager，通知走 NotificationCompat</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="326" width="440" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>03　两个成果各自立得住</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="348" width="440" height="46">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>P3 有独立 LAUNCHER 入口可单独演示，又复用主 App 的数据库与调度，同一个仓库里能分别追溯提交记录</p>
+      </content>
+    </shape>
+
+    <line startX="540" startY="146" endX="540" endY="424">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="570" topLeftY="132" width="310" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" bold="true" wrap="false">
+        <p>已知边界，不打算藏</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="570" topLeftY="156" width="310" height="110">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>统计页“待触发提醒”只按完成状态过滤，未再按时间判定，与 P3 的三态标签口径略有差异。</p>
+        <p>WiFi 开关受 Android 系统限制，只能跳设置页，无法在应用内真正切换。</p>
+        <p>语音识别依赖系统接口，模拟器缺 Google 服务时需改用文字输入。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="570" topLeftY="284" width="310" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" bold="true" wrap="false">
+        <p>下一步优先做这两件</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="570" topLeftY="308" width="310" height="100">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>提醒扩到重复类型，支持每天、每周固定时间。</p>
+        <p>规则支持 JSON 导入导出，让自定义指令可以备份和分享。</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="434" endX="880" endY="434">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="444" width="800" height="38">
+      <content textType="body" fontSize="9" color="rgb(0, 112, 186)" bold="true" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>仓库 github.com/zty-666-star/Voice-intelligence　·　开发文档 docs/智能语音助手课程设计开发文档.docx　·　本节 PPT 与演示录屏同目录存放</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：本项目源码、开发文档与 Git 提交记录，结论均可复现</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>最后总结三句：能解释、能执行、能独立跑。</p>
+      <p>右边我主动列了三个已知问题，比如统计页的口径跟 P3 不完全一致，这个我清楚，也写在了文档里。</p>
+      <p>后续想做的两件事是重复提醒和规则导入导出，代码已经留好了扩展点。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

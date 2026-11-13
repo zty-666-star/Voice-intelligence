@@ -1,0 +1,127 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>03 / 12 · 设计目标</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>通用助手答得对，但解释不了为什么对</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="132" width="360" height="20">
+      <content textType="caption" fontSize="10" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>通用语音助手在本门课程场景里的三个缺口</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="500" topLeftY="132" width="380" height="20">
+      <content textType="caption" fontSize="10" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>本项目对应的三条设计原则</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="162" width="360" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>01　识别结果不可解释</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="188" width="360" height="52">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>云端意图模型只给最终答案，问依据时既拿不到命中的规则，也拿不到置信度</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="252" width="360" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>02　离线或弱网直接失效</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="278" width="360" height="52">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>模拟器没有 Google 服务时，语言包与词库都下载不下来，中文连输入都成问题</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="342" width="360" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>03　不认识本课程的具体指令</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="368" width="360" height="52">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>“10 秒后提醒我交安卓作业”“打开蓝牙”这类指令通用助手无法落到具体动作</p>
+      </content>
+    </shape>
+
+    <line startX="470" startY="152" endX="470" endY="424">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="500" topLeftY="162" width="380" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>01　置信度与依据一起输出</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="500" topLeftY="188" width="380" height="52">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>每条回复带命中的规则 ID、意图类别和 0.35 到 0.96 的置信度，可逐级回溯</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="500" topLeftY="252" width="380" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>02　解析链路全本地</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="500" topLeftY="278" width="380" height="52">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>正则规则保存在 Room 中，解析与槽位抽取都在设备上完成，断网不影响功能</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="500" topLeftY="342" width="380" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>03　规则是数据，不是硬编码</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="500" topLeftY="368" width="380" height="52">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>规则库可新增规则、改正则与响应模板，命中次数实时累计到统计看板</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="442" endX="880" endY="442">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="452" width="800" height="24">
+      <content textType="body" fontSize="13" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>于是引擎的第一原则：给出动作的同时，必须给出可核对的依据。</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>为什么不直接接一个大模型或者通用语音助手？因为课程要求能解释每一行关键代码，而黑盒模型恰恰解释不了。</p>
+      <p>左边三个缺口是真实遇到过的：模拟器里 Google 服务不可用，中文语言包根本下不下来；通用助手也不认识“交安卓作业”这种指令。</p>
+      <p>右边三条就是我的设计约束，后面所有实现都是围绕它们展开的。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

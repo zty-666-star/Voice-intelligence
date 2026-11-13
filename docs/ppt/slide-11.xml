@@ -1,0 +1,136 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>11 / 12 · 数据与工程</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>一个数据库文件，两个模块共用</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="136" width="460" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>AppDatabase 中三张表，库名 voice_intelligence.db</p>
+      </content>
+    </shape>
+
+    <table topLeftX="80" topLeftY="160" width="460" height="150">
+      <colgroup>
+        <col width="132"/>
+        <col width="248"/>
+        <col width="80"/>
+      </colgroup>
+      <tr height="30">
+        <td>
+          <fill><fillColor color="rgb(0, 48, 135)"/></fill>
+          <content textType="body" fontSize="10" bold="true" color="rgb(255, 255, 255)" textAlign="left"><p>表名</p></content>
+        </td>
+        <td>
+          <fill><fillColor color="rgb(0, 48, 135)"/></fill>
+          <content textType="body" fontSize="10" bold="true" color="rgb(255, 255, 255)" textAlign="left"><p>关键字段</p></content>
+        </td>
+        <td>
+          <fill><fillColor color="rgb(0, 48, 135)"/></fill>
+          <content textType="body" fontSize="10" bold="true" color="rgb(255, 255, 255)" textAlign="left"><p>用途</p></content>
+        </td>
+      </tr>
+      <tr height="40">
+        <td><content textType="body" fontSize="9" fontFamily="Consolas" color="rgb(71, 85, 105)" textAlign="left"><p>command_rules</p></content></td>
+        <td><content textType="body" fontSize="9" color="rgb(71, 85, 105)" textAlign="left"><p>regexPattern / priority / isEnabled / triggerCount</p></content></td>
+        <td><content textType="body" fontSize="9" color="rgb(71, 85, 105)" textAlign="left"><p>规则库</p></content></td>
+      </tr>
+      <tr height="40">
+        <td><content textType="body" fontSize="9" fontFamily="Consolas" color="rgb(71, 85, 105)" textAlign="left"><p>reminders</p></content></td>
+        <td><content textType="body" fontSize="9" color="rgb(71, 85, 105)" textAlign="left"><p>triggerTimeMillis / isCompleted / snoozeCount</p></content></td>
+        <td><content textType="body" fontSize="9" color="rgb(71, 85, 105)" textAlign="left"><p>提醒</p></content></td>
+      </tr>
+      <tr height="40">
+        <td><content textType="body" fontSize="9" fontFamily="Consolas" color="rgb(71, 85, 105)" textAlign="left"><p>chat_messages</p></content></td>
+        <td><content textType="body" fontSize="9" color="rgb(71, 85, 105)" textAlign="left"><p>matchedIntent / extractedSlotsJson / confidence</p></content></td>
+        <td><content textType="body" fontSize="9" color="rgb(71, 85, 105)" textAlign="left"><p>对话</p></content></td>
+      </tr>
+    </table>
+
+    <shape type="text" topLeftX="80" topLeftY="326" width="460" height="90">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.65" verticalAlign="top">
+        <p>数据库用 @Volatile 双重检查实现单例，主 App 与 P3 拿到的是同一个 AppDatabase 实例，不存在各自开库导致数据割裂。</p>
+        <p>语音创建的提醒写法与 P3 手动创建的完全一致，因此两边列表能互相同步。</p>
+      </content>
+    </shape>
+
+    <line startX="580" startY="146" endX="580" endY="424">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="610" topLeftY="140" width="270" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>Git 记录</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="610" topLeftY="156" width="270" height="60">
+      <content textType="body" fontSize="44" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>24</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="610" topLeftY="216" width="270" height="22">
+      <content textType="body" fontSize="11" color="rgb(100, 116, 139)" wrap="false">
+        <p>次提交，贯穿整个开发周期</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="610" topLeftY="252" width="270" height="60">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6" verticalAlign="top">
+        <p>从建仓、骨架、持久化、设备能力、P3 立项，到开发文档与 PPT，按实验课进度分批提交。</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="610" topLeftY="330" width="270" height="90">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.65" verticalAlign="top">
+        <p>提交信息只写做了什么，例如“实现五阶段指令解析引擎”“补齐设备控制真实调用”。</p>
+        <p>每次提交都可单独 review，没有出现 update、111 这类无意义信息。</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="430" endX="880" endY="430">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="440" width="800" height="22">
+      <content textType="body" fontSize="10" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>仓库：github.com/zty-666-star/Voice-intelligence　·　默认分支 main，本地与远程保持一致</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：data/AppDatabase.kt 的实体定义，以及 git log 的实际提交数与提交信息</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>伴生模块的评分点里有一条是“与主 App 数据打通”，关键就在这里：两个模块用的是同一个数据库实例。</p>
+      <p>语音说一句“十秒后提醒我交作业”，P3 列表里马上能看到这条，因为写的是同一张表。</p>
+      <p>右边是 Git 记录，一共 24 次提交，按实验课进度铺开，没有临时凑数。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

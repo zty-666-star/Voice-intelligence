@@ -1,0 +1,111 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>09 / 12 · 权限与状态</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>权限被拒不是终点，是另一条入口</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <img src="VLjubpr1woVksFxHjUzcDMhq6he" topLeftX="96" topLeftY="128" width="142" height="300">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </img>
+    <shape type="text" topLeftX="96" topLeftY="434" width="300" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>图 5　主界面：快捷芯片与三个功能入口</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="132" width="460" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>两个运行时权限，三档降级路径</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="156" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>01　录音权限被拒　RECORD_AUDIO</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="176" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>顶部出现“【权限降级模式】”横幅，语音键不可用，文字输入框与全部解析能力照常工作</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="222" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>02　通知权限被拒　POST_NOTIFICATIONS</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="242" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>提醒仍然正常写入 Room 并进入 P3 列表，只是不弹通知栏，页面提示用户去系统设置里开启</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="420" topLeftY="288" width="460" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>03　识别失败的兜底　错误码转译</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="308" width="460" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>VoiceRecognizerHelper 把 ERROR_NO_MATCH、ERROR_INSUFFICIENT_PERMISSIONS 等原始码翻成中文提示，用户看得懂</p>
+      </content>
+    </shape>
+
+    <line startX="420" startY="356" endX="880" endY="356">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="420" topLeftY="366" width="460" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>三种状态 UI 都在界面上有具体承载</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="420" topLeftY="390" width="460" height="80">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.65" verticalAlign="top">
+        <p>空态：首启无消息时显示引导文案与四条快捷指令芯片，不让用户面对空列表</p>
+        <p>加载态：发送后先插入用户气泡，回复气泡占位，解析完成后同一条更新为结果</p>
+        <p>错误态：降级横幅、识别失败提示、设备不支持说明，三者都是可见文案而非静默失败</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：ui/chat/VoiceChatActivity.kt 中两个 registerForActivityResult 权限请求器与空态视图 tvEmptyChat</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>课程第七条要求加载态、空态、错误态都要有，第五条要求权限拒绝后还能跑，这一页就是把这两条一起交代。</p>
+      <p>最关键的一点：拒绝录音权限之后，文字输入这条路完全不受影响，引擎、规则、设备控制全都还能用。</p>
+      <p>通知权限被拒也一样，提醒照样入库，只是不弹通知。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

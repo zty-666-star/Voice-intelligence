@@ -1,0 +1,120 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>10 / 12 · 伴生模块</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>提醒响了，在通知栏里就能办完</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <img src="K3z2bpjN0oomVhxzrXIcukmq6we" topLeftX="96" topLeftY="128" width="150" height="317">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </img>
+    <img src="Pmlybh7ygob32sx6JCrc1SGD6Hb" topLeftX="266" topLeftY="128" width="150" height="317">
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </img>
+
+    <shape type="text" topLeftX="440" topLeftY="132" width="440" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>一条提醒从语音到闭环的四个环节</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="440" topLeftY="156" width="440" height="18">
+      <content textType="body" fontSize="10" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>01　主 App 解析后写库并调度</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="440" topLeftY="175" width="440" height="18">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>插入 reminders 表，再 enqueueUniqueWork(“reminder_work_$id”, REPLACE)</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="440" topLeftY="204" width="440" height="18">
+      <content textType="body" fontSize="10" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>02　ReminderWorker 到点执行</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="440" topLeftY="223" width="440" height="18">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>CoroutineWorker 建高优先级渠道，标题带【定时提醒】并附原指令</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="440" topLeftY="252" width="440" height="18">
+      <content textType="body" fontSize="10" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>03　通知里直接处理</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="440" topLeftY="271" width="440" height="18">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>一键完成、延后 5 分钟两个 action，各自带不同的 requestCode</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="440" topLeftY="300" width="440" height="18">
+      <content textType="body" fontSize="10" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>04　接收器回写状态</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="440" topLeftY="319" width="440" height="36">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45">
+        <p>NotificationActionReceiver 用 goAsync() 切 IO 线程：完成则置位并取消任务，延后则改时间并重建唯任务</p>
+      </content>
+    </shape>
+
+    <line startX="440" startY="366" endX="880" endY="366">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="440" topLeftY="376" width="440" height="40">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.6">
+        <p>伴生模块另注册一个 LAUNCHER 入口，taskAffinity 独立，可以单独启动，也可以从主屏“我的待办”直接跳进来。</p>
+        <p>列表项带三态标签：已完成、已提醒、待触发，状态由数据库字段与触发时间共同判定。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="96" topLeftY="452" width="330" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>图 6　P3 提醒中心　图 7　通知栏双按钮</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：companion/ReminderWorker.kt 与 companion/NotificationActionReceiver.kt，通知渠道 voice_companion_reminder_channel</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>伴生模块 P3 的要求是小而完整，所以它只做一件事：把提醒管到底。</p>
+      <p>左边是提醒中心，右边是通知栏。老师说“通知内直接操作”，我就把一键完成和延后五分钟做成了两个按钮，不用打开 App 就能处理。</p>
+      <p>技术上用 WorkManager 的唯一任务，同名任务不会重复排队，延后就是改时间重建一条。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

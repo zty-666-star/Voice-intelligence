@@ -1,0 +1,131 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>02 / 12 · 成果构成</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>两个独立可评分的成果，共用一套本地数据</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="146" width="320" height="24">
+      <content textType="body" fontSize="17" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>主 App ｜ C3 智能语音助手</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="176" width="320" height="32">
+      <content textType="caption" fontSize="10" color="rgb(148, 163, 184)" lineSpacing="multiple:1.4" verticalAlign="top">
+        <p>2 学分 · 技术深度 · 强制技术点为语音识别、规则引擎与架构</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="214" width="320" height="78">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.55" verticalAlign="top">
+        <p>语音输入经槽位抽取进入五阶段匹配</p>
+        <p>命中后执行动作，并由 TTS 播报结果</p>
+        <p>规则存在 Room 中，可增删改并累计命中</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="302" endX="400" endY="302">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="314" width="320" height="24">
+      <content textType="body" fontSize="17" color="rgb(0, 48, 135)" bold="true" wrap="false">
+        <p>伴生模块 ｜ P3 通知提醒中心</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="344" width="320" height="32">
+      <content textType="caption" fontSize="10" color="rgb(148, 163, 184)" lineSpacing="multiple:1.4" verticalAlign="top">
+        <p>1 学分 · 小而完整 · 强制技术点为 WorkManager 与通知</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="382" width="320" height="78">
+      <content textType="body" fontSize="11" color="rgb(71, 85, 105)" lineSpacing="multiple:1.55" verticalAlign="top">
+        <p>独立 LAUNCHER 入口，可单独启动</p>
+        <p>也支持从主屏“我的待办”直达</p>
+        <p>读写同一份 Room 数据，通知栏直接处理</p>
+      </content>
+    </shape>
+
+    <table topLeftX="420" topLeftY="146" width="460" height="282">
+      <colgroup>
+        <col width="292"/>
+        <col width="168"/>
+      </colgroup>
+      <tr height="30">
+        <td>
+          <fill><fillColor color="rgb(0, 48, 135)"/></fill>
+          <content textType="body" fontSize="10" bold="true" color="rgb(255, 255, 255)" textAlign="left"><p>主 App 最低复杂度标准</p></content>
+        </td>
+        <td>
+          <fill><fillColor color="rgb(0, 48, 135)"/></fill>
+          <content textType="body" fontSize="10" bold="true" color="rgb(255, 255, 255)" textAlign="left"><p>本项目落地</p></content>
+        </td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>1　4 个以上界面，含列表到详情</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>5 个界面，规则库到详情</p></content></td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>2　Room / DataStore / 文件至少一种</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>Room 三张表</p></content></td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>3　真实 API / 设备能力 / 后台任务</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>麦克风、设备、WorkManager</p></content></td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>4　协程 + ViewModel，无主线程阻塞</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>全异步 StateFlow</p></content></td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>5　权限申请与降级，拒绝后仍可运行</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>三档降级，文本仍可用</p></content></td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>6　具备算法 / 规则引擎 / 统计 / 推荐</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>规则引擎 + 统计看板</p></content></td>
+      </tr>
+      <tr height="36">
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>7　加载态、空态、错误态 UI 完整</p></content></td>
+        <td><content textType="body" fontSize="10" color="rgb(71, 85, 105)" textAlign="left"><p>空态 / 降级 / 错误转译</p></content></td>
+      </tr>
+    </table>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：《Android 课程设计 · 选题与开发指南》第二节最低复杂度标准，逐条对照本仓库实现</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>这一页先讲清结构：主 App 和伴生模块是两个独立可评分的成果，但跑在同一个工程里、共用一套 Room 数据。</p>
+      <p>右边这七条是课程给的硬指标，我逐条核对了实现，都能在源码里指到具体类。</p>
+      <p>特别说明第五条：拒绝权限之后应用不会崩，会切到文本模式继续跑。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

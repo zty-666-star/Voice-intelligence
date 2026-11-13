@@ -1,0 +1,251 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>05 / 12 · 核心机制</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>命中即停，六档信心从 0.96 递减到 0.35</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="text" topLeftX="124" topLeftY="128" width="180" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>匹配阶段</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="128" width="380" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>触发条件</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="128" width="80" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>置信度</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="128" width="70" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>动作</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="148" endX="880" endY="148">
+      <border color="rgb(0, 48, 135)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="158" width="40" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>01</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="124" topLeftY="156" width="180" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>自定义规则优先</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="157" width="380" height="34">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.4">
+        <p>Room 中启用的规则按 priority 降序，正则 find() 命中即返回</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="154" width="80" height="24">
+      <content textType="body" fontSize="15" color="rgb(0, 48, 135)" bold="true" textAlign="right" wrap="false">
+        <p>0.96</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="157" width="70" height="20">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>按模板回填</p>
+      </content>
+    </shape>
+    <line startX="80" startY="200" endX="880" endY="200">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="210" width="40" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>02</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="124" topLeftY="208" width="180" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>四则运算</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="209" width="380" height="34">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.4">
+        <p>槽位中出现 MATH_RESULT，即当前句包含可计算表达式</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="206" width="80" height="24">
+      <content textType="body" fontSize="15" color="rgb(0, 48, 135)" bold="true" textAlign="right" wrap="false">
+        <p>0.94</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="209" width="70" height="20">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>直接求值</p>
+      </content>
+    </shape>
+    <line startX="80" startY="252" endX="880" endY="252">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="262" width="40" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>03</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="124" topLeftY="260" width="180" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>自然语言定时</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="261" width="380" height="34">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.4">
+        <p>文本含 提醒 / 闹钟 / 别忘了 / 叫我，抽出时间与事项两个槽位</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="258" width="80" height="24">
+      <content textType="body" fontSize="15" color="rgb(0, 48, 135)" bold="true" textAlign="right" wrap="false">
+        <p>0.91</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="261" width="70" height="20">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>落库入队</p>
+      </content>
+    </shape>
+    <line startX="80" startY="304" endX="880" endY="304">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="314" width="40" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>04</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="124" topLeftY="312" width="180" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>设备控制</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="313" width="380" height="34">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.4">
+        <p>槽位中出现 DEVICE_TARGET，如 蓝牙 / WiFi / 手电筒 / 静音 / 音量</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="310" width="80" height="24">
+      <content textType="body" fontSize="15" color="rgb(0, 48, 135)" bold="true" textAlign="right" wrap="false">
+        <p>0.89</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="313" width="70" height="20">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>真实 API</p>
+      </content>
+    </shape>
+    <line startX="80" startY="356" endX="880" endY="356">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="366" width="40" height="20">
+      <content textType="body" fontSize="13" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>05</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="124" topLeftY="364" width="180" height="20">
+      <content textType="body" fontSize="12" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>待办查询</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="365" width="380" height="34">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.4">
+        <p>含 查看提醒 / 有哪些提醒 / 我的待办，跳转 P3 提醒中心</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="362" width="80" height="24">
+      <content textType="body" fontSize="15" color="rgb(0, 48, 135)" bold="true" textAlign="right" wrap="false">
+        <p>0.88</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="365" width="70" height="20">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" wrap="false">
+        <p>页面跳转</p>
+      </content>
+    </shape>
+    <line startX="80" startY="408" endX="880" endY="408">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="418" width="40" height="20">
+      <content textType="body" fontSize="13" color="rgb(148, 163, 184)" bold="true" wrap="false">
+        <p>06</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="124" topLeftY="416" width="180" height="20">
+      <content textType="body" fontSize="12" color="rgb(100, 116, 139)" bold="true" wrap="false">
+        <p>兜底引导</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="320" topLeftY="417" width="380" height="34">
+      <content textType="body" fontSize="9" color="rgb(100, 116, 139)" lineSpacing="multiple:1.4">
+        <p>五档全部未命中，返回可说的指令示例，不静默失败</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="716" topLeftY="414" width="80" height="24">
+      <content textType="body" fontSize="15" color="rgb(148, 163, 184)" bold="true" textAlign="right" wrap="false">
+        <p>0.35</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="812" topLeftY="417" width="70" height="20">
+      <content textType="body" fontSize="9" color="rgb(100, 116, 139)" wrap="false">
+        <p>给出示例</p>
+      </content>
+    </shape>
+    <line startX="80" startY="460" endX="880" endY="460">
+      <border color="rgb(0, 48, 135)" width="1"/>
+    </line>
+
+    <shape type="text" topLeftX="80" topLeftY="468" width="800" height="22">
+      <content textType="body" fontSize="11" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>顺序不是随意的：越靠前越具体、越可核对，自定义规则永远压过内置能力。</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：core/engine/CommandRuleEngine.kt 中 parse() 的六个分支，置信度为代码中的实际常量</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>引擎的调度逻辑是六个分支顺序判断，第一个命中就返回，这就是所谓五阶段加兜底。</p>
+      <p>置信度不是随口给的，是代码里的常量：规则命中 0.96，运算 0.94，提醒 0.91，设备 0.89，查询 0.88，兜底 0.35。</p>
+      <p>为什么自定义规则排第一？因为用户自己写的规则最具体，必须优先于内置能力。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

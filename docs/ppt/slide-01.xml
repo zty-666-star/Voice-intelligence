@@ -1,0 +1,57 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(0, 48, 135)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="rect" topLeftX="80" topLeftY="118" width="3" height="252">
+      <fill>
+        <fillColor color="rgb(0, 112, 186)"/>
+      </fill>
+    </shape>
+    <shape type="text" topLeftX="640" topLeftY="90" width="280" height="24">
+      <content textType="caption" fontSize="11" color="rgba(212,229,247,0.8)" textAlign="right" wrap="false">
+        <p>主 App C3 · 伴生模块 P3</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="112" topLeftY="150" width="720" height="92">
+      <content textType="title" fontSize="58" color="rgb(255, 255, 255)" bold="true" lineSpacing="multiple:1.1" wrap="false">
+        <p>智音助手 C3</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="112" topLeftY="252" width="740" height="46">
+      <content textType="headline" fontSize="24" color="rgb(212, 229, 247)" wrap="false">
+        <p>自定义指令解析引擎 · 从语音到动作的规则化实现</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="112" topLeftY="306" width="740" height="28">
+      <content textType="body" fontSize="13" color="rgba(255,255,255,0.7)" wrap="false">
+        <p>Kotlin · Jetpack · Room · WorkManager · 原生 Android</p>
+      </content>
+    </shape>
+    <line startX="112" startY="382" endX="672" endY="382">
+      <border color="rgba(255,255,255,0.28)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="112" topLeftY="400" width="740" height="30">
+      <content textType="body" fontSize="14" color="rgba(255,255,255,0.92)" wrap="false">
+        <p>张童宇　｜　202405100229　｜　移动互联网应用开发技术 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="112" topLeftY="436" width="500" height="24">
+      <content textType="caption" fontSize="11" color="rgba(255,255,255,0.6)" wrap="false">
+        <p>2026 年 11 月　·　仓库 github.com/zty-666-star/Voice-intelligence</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>各位老师好，我是物联网专业张童宇，学号 202405100229。</p>
+      <p>我做的课程设计题目是 C3 智能语音助手，核心是自定义指令解析引擎，另外配了一个伴生模块 P3 通知提醒中心。</p>
+      <p>下面我用十二页把设计思路、关键实现和实测证据讲清楚。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="fade"/>
+  </animation>
+</slide>

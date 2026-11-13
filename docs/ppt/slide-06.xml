@@ -1,0 +1,131 @@
+<slide>
+  <style>
+    <fill>
+      <fillColor color="rgb(255, 255, 255)"/>
+    </fill>
+  </style>
+  <data>
+    <shape type="text" topLeftX="80" topLeftY="40" width="500" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>智音助手 C3 · 课程设计答辩</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="740" topLeftY="40" width="140" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" textAlign="right" wrap="false">
+        <p>06 / 12 · 槽位算法</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="80" topLeftY="66" width="820" height="46">
+      <content textType="title" fontSize="30" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>把“10 秒后”变成毫秒时间戳，靠四组正则</p>
+      </content>
+    </shape>
+    <line startX="80" startY="118" endX="880" endY="118">
+      <border color="rgb(0, 48, 135)" width="2"/>
+    </line>
+
+    <shape type="rect" topLeftX="80" topLeftY="146" width="452" height="250">
+      <fill>
+        <fillColor color="rgb(248, 250, 252)"/>
+      </fill>
+      <border color="rgb(212, 229, 247)" width="1"/>
+    </shape>
+    <shape type="text" topLeftX="96" topLeftY="162" width="424" height="226">
+      <content textType="body" fontSize="9" fontFamily="Consolas" color="rgb(51, 65, 85)" lineSpacing="multiple:1.5" verticalAlign="top" wrap="false">
+        <p>// SlotExtractor.kt 中的四组槽位正则</p>
+        <p>RELATIVE_TIME</p>
+        <p>  ([零一二两三四五六七八九十百\d]+|半)</p>
+        <p>  (个)?(小时|分钟|分|秒|天)后?</p>
+        <p>ABSOLUTE_TIME</p>
+        <p>  (今天|明天|后天) + (早上|下午|晚上…)</p>
+        <p>  + ([零一二…]+|\d+)点([零一二…]+分)?</p>
+        <p>DEVICE_TARGET</p>
+        <p>  (打开|开启|关闭|关掉|调高|调低)</p>
+        <p>  + (蓝牙|WiFi|无线网|手电筒|静音|音量)</p>
+        <p>MATH_EXPR</p>
+        <p>  [\d零一二…]+ *[加减乘除/×÷] * [\d零一二…]+</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="560" topLeftY="146" width="320" height="18">
+      <content textType="caption" fontSize="9" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>四个不能省的处理细节</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="560" topLeftY="172" width="320" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>01　中文数字逐字进位</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="560" topLeftY="192" width="320" height="38">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>“十五”解析为 15、“二十五”为 25、“一百”为 100，遇到纯阿拉伯数字直接短路</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="560" topLeftY="240" width="320" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>02　秒级命令单独一条路</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="560" topLeftY="260" width="320" height="38">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>“10 秒后”不折算成分钟，直接用毫秒时间戳调度，否则界面会显示成“1 分钟”</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="560" topLeftY="308" width="320" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>03　绝对时间过点自动顺延</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="560" topLeftY="328" width="320" height="38">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>“今天下午三点”若当前已过三点，自动推到明天同一时刻，而不是立刻触发</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="560" topLeftY="376" width="320" height="18">
+      <content textType="body" fontSize="11" color="rgb(0, 28, 84)" bold="true" wrap="false">
+        <p>04　抽不出时间也要给默认值</p>
+      </content>
+    </shape>
+    <shape type="text" topLeftX="560" topLeftY="396" width="320" height="38">
+      <content textType="body" fontSize="9" color="rgb(71, 85, 105)" lineSpacing="multiple:1.45" verticalAlign="top">
+        <p>兜底一分钟后再提醒，函数不抛异常，主流程永远拿得到可调度的结果</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="414" width="800" height="22">
+      <content textType="body" fontSize="11" color="rgb(0, 112, 186)" bold="true" wrap="false">
+        <p>槽位是解析结果的最小单元，也是界面上那行“时间=10 秒后 ｜ 事项=交安卓作业”徽章的来源。</p>
+      </content>
+    </shape>
+
+    <shape type="text" topLeftX="80" topLeftY="440" width="800" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>注：正则已改写为 raw string，避免 Kotlin 把 \d 与 \s 当成非法转义序列</p>
+      </content>
+    </shape>
+
+    <line startX="80" startY="486" endX="880" endY="486">
+      <border color="rgb(226, 232, 240)" width="1"/>
+    </line>
+    <shape type="text" topLeftX="80" topLeftY="494" width="760" height="18">
+      <content textType="caption" fontSize="9" color="rgb(148, 163, 184)" wrap="false">
+        <p>来源：core/engine/SlotExtractor.kt 的 RELATIVE_TIME / ABSOLUTE_TIME / DEVICE_CONTROL / MATH 四组常量</p>
+      </content>
+    </shape>
+  </data>
+  <note>
+    <content textType="body">
+      <p>这一页是算法里最细的部分：怎么从一句中文里把时间、事项、设备抽出来。</p>
+      <p>几个坑我都踩过，比如最初用普通字符串写正则，Kotlin 把 \d 当成非法转义，编译直接失败，后来改成 raw string。</p>
+      <p>还有“10 秒后”这个问题，一开始被当成 1 分钟，徽章上显示 1 分钟，跟文案矛盾，所以单独给秒留了一条路。</p>
+    </content>
+  </note>
+  <animation>
+    <transition type="none"/>
+  </animation>
+</slide>

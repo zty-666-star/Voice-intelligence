@@ -15,6 +15,7 @@ import com.zty.voiceintelligence.data.entity.RuleEntity
 import com.zty.voiceintelligence.data.repository.VoiceRepository
 import com.zty.voiceintelligence.databinding.ActivityRuleListBinding
 import com.zty.voiceintelligence.databinding.ItemRuleBinding
+import com.zty.voiceintelligence.ui.common.applyStatusBarInset
 import kotlinx.coroutines.launch
 
 /**
@@ -30,6 +31,7 @@ class RuleListActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityRuleListBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.headerBar.applyStatusBarInset()
         repository = VoiceRepository(this)
 
         val adapter = object : RecyclerView.Adapter<RuleViewHolder>() {

@@ -18,6 +18,8 @@ import com.zty.voiceintelligence.companion.ui.ReminderCenterActivity
 import com.zty.voiceintelligence.core.voice.TtsHelper
 import com.zty.voiceintelligence.core.voice.VoiceRecognizerHelper
 import com.zty.voiceintelligence.databinding.ActivityVoiceChatBinding
+import com.zty.voiceintelligence.ui.common.applyNavigationBarInset
+import com.zty.voiceintelligence.ui.common.applyStatusBarInset
 import com.zty.voiceintelligence.ui.rules.RuleListActivity
 import com.zty.voiceintelligence.ui.stats.EngineStatsActivity
 import kotlinx.coroutines.launch
@@ -56,6 +58,8 @@ class VoiceChatActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityVoiceChatBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.headerBar.applyStatusBarInset()
+        binding.inputBar.applyNavigationBarInset()
 
         ttsHelper = TtsHelper(this)
         voiceHelper = VoiceRecognizerHelper(

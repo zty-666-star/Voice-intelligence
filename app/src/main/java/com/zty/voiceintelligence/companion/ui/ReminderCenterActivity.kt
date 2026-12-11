@@ -15,6 +15,7 @@ import com.zty.voiceintelligence.data.entity.ReminderEntity
 import com.zty.voiceintelligence.data.repository.VoiceRepository
 import com.zty.voiceintelligence.databinding.ActivityReminderCenterBinding
 import com.zty.voiceintelligence.databinding.ItemReminderBinding
+import com.zty.voiceintelligence.ui.common.applyStatusBarInset
 import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -35,6 +36,7 @@ class ReminderCenterActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityReminderCenterBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.headerBar.applyStatusBarInset()
         repository = VoiceRepository(this)
 
         val adapter = object : RecyclerView.Adapter<ReminderHolder>() {

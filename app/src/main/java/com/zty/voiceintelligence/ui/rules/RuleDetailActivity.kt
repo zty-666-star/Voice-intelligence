@@ -8,6 +8,7 @@ import androidx.lifecycle.lifecycleScope
 import com.zty.voiceintelligence.data.entity.RuleEntity
 import com.zty.voiceintelligence.data.repository.VoiceRepository
 import com.zty.voiceintelligence.databinding.ActivityRuleDetailBinding
+import com.zty.voiceintelligence.ui.common.applyStatusBarInset
 import kotlinx.coroutines.launch
 import java.util.regex.Pattern
 
@@ -29,6 +30,7 @@ class RuleDetailActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityRuleDetailBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.headerBar.applyStatusBarInset()
         repository = VoiceRepository(this)
 
         val ruleId = intent.getLongExtra(EXTRA_RULE_ID, -1L)
